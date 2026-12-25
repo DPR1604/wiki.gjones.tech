@@ -1,0 +1,12 @@
+[project]
+name = "wiki-gjones-tech"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "myst-parser>=5.2.1",
+    "sphinx>=9.2.0",
+    "sphinx-autobuild>=2025.8.25",
+    "sphinx-pdj-theme>=0.7.3",
+]
