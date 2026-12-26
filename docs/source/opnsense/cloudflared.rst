@@ -13,7 +13,7 @@ Check what the latest version of cloudflared is `here <https://github.com/kjake/
 Install the binary
 ------------------
 
-ssh into the opnsense router
+ssh into the opnsense router press 8 and then hit enter
 
 Press 8 and enter to get the shell::
 
@@ -99,7 +99,8 @@ Configure RC: ::
   cloudflared_mode="--no-autoupdate tunnel run --post-quantum"
   EOF
 
-Start the Service: ::
+Start the Service
+^^^^^^^^^^^^^^^^^
 
   # Start the service
   service cloudflared start
