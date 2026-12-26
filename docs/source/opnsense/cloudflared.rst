@@ -100,7 +100,8 @@ Configure RC: ::
   EOF
 
 Start the Service
-^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^ 
+::
 
   # Start the service
   service cloudflared start
